@@ -1,0 +1,1 @@
+![](corrlab/corrlab_logo_smaller.jpg)
