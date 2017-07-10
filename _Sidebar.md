@@ -1,1 +1,1 @@
-![](corrlab/corrlab_logo_smaller.jpg)
+![](https://github.com/jaroslavmerc/corrlab/Logo/corrlab_logo.jpg)
