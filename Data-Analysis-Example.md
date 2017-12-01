@@ -31,15 +31,15 @@ Corresponding to the result of the analysis we found three different periods (P 
 
 By closer analysis of the phase diagrams (in the figures below), we can find that the only real period found is P = 334.4 days and the remaining two are multiples of it.
 
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka8.jpg" height="240"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka9.jpg" height="240"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka10.jpg" height="240"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka8.jpg" height="200"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka9.jpg" height="200"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka10.jpg" height="200"/>
 
 The results shown in the figure are obtained using a classic correlation analysis. Correlograms obtained by other methods available in CorrLAB are also shown in the figures below. The results of all three methods are very similar (period found P = 334.4 - 335.5 days).
 
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka5.jpg" height="240"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka6.jpg" height="240"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka7.jpg" height="240"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka5.jpg" height="200"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka6.jpg" height="200"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka7.jpg" height="200"/>
 
 To obtain more accurate period, we can find the second, third, and several of the following maxima, and divide the values of these multiples by their order and finally average the results.
 
