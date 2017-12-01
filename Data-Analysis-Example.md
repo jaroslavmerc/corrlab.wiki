@@ -37,9 +37,9 @@ By closer analysis of the phase diagrams (in the figures below), we can find tha
 
 The results shown in the figure are obtained using a classic correlation analysis. Correlograms obtained by other methods available in CorrLAB are also shown in the figures below. The results of all three methods are very similar (period found P = 334.4 - 335.5 days).
 
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka5.jpg" height="180"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka6.jpg" height="180"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka7.jpg" height="180"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka5.jpg" height="175"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka6.jpg" height="175"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka7.jpg" height="175"/>
 
 To obtain more accurate period, we can find the second, third, and several of the following maxima, and divide the values of these multiples by their order and finally average the results.
 
