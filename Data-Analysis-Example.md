@@ -4,7 +4,7 @@ In the first step, we need to set the parameters of the analysis. We want to sea
 
 In the case of period analysis, we have a choice of three options, for example, we begin with a classical correlation analysis.
 
-Mira Ceti has, according to the literature, the pulsation period of about 333 days (Reid and Goldston, 2002), so we can search for periods up to a maximum of 1,000 days. This is set in the window for the maximum period.
+Mira Ceti has, according to the literature, the pulsation period of about 333 days (Reid & Goldston 2002), so we can search for periods up to a maximum of 1,000 days. This is set in the window for the maximum period.
 
 In classical correlation analysis, it is necessary to ensure the equidistance of the input data, so it is necessary to do interpolation. We can keep the resolution preset for 0.1 days (more precision is not required for such a long-period star), and as a method, we will leave the pchip method that appears to be the best according to our tests.
 
