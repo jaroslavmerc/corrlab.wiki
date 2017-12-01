@@ -10,7 +10,7 @@ Mira Ceti has, according to the literature, the pulsation period of about 333 da
 
 In classical correlation analysis, it is necessary to ensure the equidistance of the input data, so it is necessary to do interpolation. We can keep the resolution preset for 0.1 days (more precision is not required for such a long-period star), and as a method, we will leave the pchip method that appears to be the best according to our tests.
 
-![](https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka1.jpg)
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka1.jpg" height="350" align="middle"/>
 
 After setting the necessary parameters, we can load the data into the program. The dataset has to be in the form of a two-column matrix, the first column of which is the time (JD) and the second is measured magnitude (in our case in the V filter).
 
@@ -31,15 +31,15 @@ Corresponding to the result of the analysis we found three different periods (P 
 
 By closer analysis of the phase diagrams (in the figures below), we can find that the only real period found is P = 334.4 days and the remaining two are multiples of it.
 
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka8.jpg" height="200"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka9.jpg" height="200"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka10.jpg" height="200"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka8.jpg" height="180"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka9.jpg" height="180"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka10.jpg" height="180"/>
 
 The results shown in the figure are obtained using a classic correlation analysis. Correlograms obtained by other methods available in CorrLAB are also shown in the figures below. The results of all three methods are very similar (period found P = 334.4 - 335.5 days).
 
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka5.jpg" height="200"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka6.jpg" height="200"/>
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka7.jpg" height="200"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka5.jpg" height="180"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka6.jpg" height="180"/>
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka7.jpg" height="180"/>
 
 To obtain more accurate period, we can find the second, third, and several of the following maxima, and divide the values of these multiples by their order and finally average the results.
 
