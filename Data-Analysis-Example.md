@@ -2,15 +2,13 @@ The whole process of the period analysis is illustrated by the photometric measu
 
 ## Parameters of the analysis and data upload
 
-In the first step, we need to set the parameters of the analysis. We want to search for periodicity in data, so we are going to select the period analysis as the type of analysis.
+<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka1.jpg" height="350" align="left"/> In the first step, we need to set the parameters of the analysis. We want to search for periodicity in data, so we are going to select the period analysis as the type of analysis.
 
 In the case of period analysis, we have a choice of three options, for example, we begin with a classical correlation analysis.
 
 Mira Ceti has, according to the literature, the pulsation period of about 333 days (Reid & Goldston 2002), so we can search for periods up to a maximum of 1,000 days. This is set in the window for the maximum period.
 
 In classical correlation analysis, it is necessary to ensure the equidistance of the input data, so it is necessary to do interpolation. We can keep the resolution preset for 0.1 days (more precision is not required for such a long-period star), and as a method, we will leave the pchip method that appears to be the best according to our tests.
-
-<img src="https://github.com/jaroslavmerc/corrlab/blob/master/Wiki/ukazka1.jpg" height="350" align="middle"/>
 
 After setting the necessary parameters, we can load the data into the program. The dataset has to be in the form of a two-column matrix, the first column of which is the time (JD) and the second is measured magnitude (in our case in the V filter).
 
