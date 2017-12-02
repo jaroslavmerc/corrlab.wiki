@@ -1,3 +1,3 @@
 ![](https://github.com/jaroslavmerc/corrlab/blob/master/Logo/corrlab_logo.jpg)
 
-[![DOI](https://zenodo.org/badge/96094561.svg)](https://zenodo.org/badge/latestdoi/96094561)
+<div style="text-align:center"><a href="https://zenodo.org/badge/latestdoi/96094561"><img src="https://zenodo.org/badge/96094561.svg" alt="DOI"></a></div>
