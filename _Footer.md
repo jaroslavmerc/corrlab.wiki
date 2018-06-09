@@ -1,1 +1,1 @@
-Recent version: v.1.0.0 <div style="text-align:center"><a href="https://zenodo.org/badge/latestdoi/96094561"><img src="https://zenodo.org/badge/96094561.svg" alt="DOI" align="center"></a></div>
+Recent version: v.1.1.0 <div style="text-align:center"><a href="https://zenodo.org/badge/latestdoi/96094561"><img src="https://zenodo.org/badge/96094561.svg" alt="DOI" align="center"></a></div>
