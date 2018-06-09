@@ -10,3 +10,4 @@ Account of the aforementioned, we decided to implement various methods of correl
 * [User Interface](https://github.com/jaroslavmerc/corrlab/wiki/User-Interface)
 * [Data Analysis Example](https://github.com/jaroslavmerc/corrlab/wiki/Data-Analysis-Example)
 * [Methods of Correlation Analysis](https://github.com/jaroslavmerc/corrlab/wiki/Methods-of-Correlation-Analysis)
+* [Change Log](https://github.com/jaroslavmerc/corrlab/wiki/Change-Log)
