@@ -1,4 +1,4 @@
-Welcome to the CorrLAB wiki!
+Welcome to the **CorrLAB Wiki**!
 
 Here, we present the application CorrLAB, the software environment for correlation and period analysis. The methods of correlation analysis briefly described here, proved to be a useful tool for the study of the complex behavior of various physical systems. It is often that the first step to understand phenomena responsible for such behavior is to determine periodicities presented in these systems. In such cases, correlation analysis would provide useful information in addition to more commonly used methods based on the Fourier transform. With small alternations, one could use the same methods also for determining of relations between the various physical characteristic of such physical systems. 
 
