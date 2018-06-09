@@ -1,1 +1,3 @@
-Recent version: v.1.1.0 <div style="text-align:center"><a href="https://zenodo.org/badge/latestdoi/96094561"><img src="https://zenodo.org/badge/96094561.svg" alt="DOI" align="center"></a></div>
+Recent version: v.1.1.0
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1069614.svg)](https://doi.org/10.5281/zenodo.1069614)
