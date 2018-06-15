@@ -1,4 +1,4 @@
-### v1.2.0 - May 23, 2018
+### v1.2.0 - May 23, 2018 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1290811.svg)](https://doi.org/10.5281/zenodo.1290811)
 
 * option to use a discrete and self-correlation method for correlation analysis
 
