@@ -1,3 +1,9 @@
+### v1.3.0 - June, 2018
+
+* uncertainties of correlation coefficients added
+* significance of the correlation coefficients obtained by discrete correlation method added
+* added an option to open correlogram and shifted datasets in a bigger window
+
 ### v1.2.0-4 - May, 2018 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1290811.svg)](https://doi.org/10.5281/zenodo.1290811)
 
 * option to use a discrete and self-correlation method for correlation analysis
