@@ -1,4 +1,4 @@
-### v1.3.0 - June, 2018
+### v1.3.0 - June, 2018 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1291340.svg)](https://doi.org/10.5281/zenodo.1291340)
 
 * uncertainties of correlation coefficients added
 * significance of the correlation coefficients obtained by discrete correlation method added
