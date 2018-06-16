@@ -1,3 +1,3 @@
-Recent version: v1.2.0
+Recent version: v1.3.0
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1069614.svg)](https://doi.org/10.5281/zenodo.1069614)
